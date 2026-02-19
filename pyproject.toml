@@ -1,0 +1,61 @@
+[build-system]
+requires      = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name            = "chart-direction"
+version         = "1.0.0"
+description     = "Detect UP/DOWN trend direction in financial line-chart screenshots using computer vision."
+readme          = "README.md"
+license         = { text = "MIT" }
+authors         = [{ name = "Mahyudeen Shahid", email = "mahyudeenshahid01@gmail.com" }]
+keywords        = ["finance", "chart", "trading", "computer-vision", "opencv", "trend"]
+classifiers     = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Office/Business :: Financial",
+]
+requires-python = ">=3.8"
+dependencies    = [
+    "opencv-python>=4.5",
+    "numpy>=1.21",
+]
+
+[project.optional-dependencies]
+dev  = ["pytest>=7", "pytest-cov", "black", "ruff", "mypy"]
+docs = ["mkdocs>=1.5", "mkdocs-material>=9", "mkdocstrings[python]>=0.24"]
+
+[project.urls]
+Homepage      = "https://github.com/MahyudeenShahid/chart-direction"
+Documentation = "https://MahyudeenShahid.github.io/chart-direction"
+Repository    = "https://github.com/MahyudeenShahid/chart-direction"
+"Bug Tracker" = "https://github.com/MahyudeenShahid/chart-direction/issues"
+Changelog     = "https://github.com/MahyudeenShahid/chart-direction/blob/main/CHANGELOG.md"
+
+[project.scripts]
+chart-direction = "chart_direction.detector:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.black]
+line-length    = 100
+target-version = ["py38"]
+
+[tool.ruff]
+line-length = 100
+select      = ["E", "F", "W", "I"]
+
+[tool.mypy]
+python_version         = "3.8"
+ignore_missing_imports = true
