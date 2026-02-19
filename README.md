@@ -21,6 +21,16 @@
 
 ---
 
+## Preview
+
+> **Web UI** — drag-and-drop a chart screenshot, get an instant UP / DOWN signal with full debug pipeline images.
+
+<p align="center">
+  <img src="image.jpg" alt="Chart Direction Analyzer — Web UI screenshot" width="900">
+</p>
+
+---
+
 ## What it does
 
 `chart-direction` takes a **screenshot of any financial line chart** and tells you whether the line at the right-hand end is going **UP** or **DOWN** — no manual cropping, no hardcoded colours, no ML model to install.
@@ -214,6 +224,7 @@ detector = ChartDirectionDetector(
 |-----|-------------|
 | [Quick Start](docs/QUICKSTART.md) | Installation, basic usage, CLI |
 | [API Reference](docs/API.md) | All classes, methods, parameters |
+| [File Reference](docs/FILES.md) | Every file explained — how it works and how it connects |
 | [Changelog](CHANGELOG.md) | Version history |
 | [Contributing](CONTRIBUTING.md) | How to contribute |
 

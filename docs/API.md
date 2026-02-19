@@ -2,6 +2,8 @@
 
 Full reference for all public classes and methods in **chart-direction**.
 
+> **See also:** [Quick Start](QUICKSTART.md) &nbsp;|&nbsp; [File Reference](FILES.md) — every file explained
+
 ---
 
 ## `ChartDirectionDetector`

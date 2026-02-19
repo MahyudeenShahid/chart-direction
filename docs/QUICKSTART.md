@@ -2,6 +2,8 @@
 
 Get up and running with **chart-direction** in under 5 minutes.
 
+> **See also:** [API Reference](API.md) &nbsp;|&nbsp; [File Reference](FILES.md) — every file explained
+
 ---
 
 ## Installation
